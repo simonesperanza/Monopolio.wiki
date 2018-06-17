@@ -10,6 +10,9 @@
 * Vender solar
          1. Vender casa al banco por la mitad del precio de compra
 
+
+* Cambiar version de java del projecto a la 1.7 o colocar la 1.8 en el laboratorio
+
          
 
 
